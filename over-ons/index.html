@@ -185,6 +185,7 @@
 (function(){var b=document.querySelector('.nav-toggle'),n=document.getElementById('hoofdmenu');if(!b||!n)return;
 function set(o){n.classList.toggle('is-open',o);b.setAttribute('aria-expanded',o?'true':'false');}
 b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+document.addEventListener('click',function(e){if(b.getAttribute('aria-expanded')==='true'&&!n.contains(e.target)&&!b.contains(e.target))set(false);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});})();
 </script>
 </body>

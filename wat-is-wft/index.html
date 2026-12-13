@@ -175,15 +175,15 @@
       <h2>Welke Wft-diploma’s heb ik nodig als hypotheekadviseur?</h2>
       <p>Voor puur hypotheekadvies zijn Wft Basis en Wft Hypothecair Krediet verplicht. Wil je breder financieel advies geven, dan heb je per productgebied het bijbehorende Wft-diploma nodig.</p>
       <div class="table-wrap" role="region" aria-labelledby="tabel-titel" tabindex="0">
-        <table>
+        <table role="table">
           <caption id="tabel-titel">Wft-diploma’s voor hypotheekadviseurs</caption>
-          <thead><tr><th scope="col">Diploma</th><th scope="col">Wanneer nodig</th><th scope="col">Voor hypotheekadvies</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Wft Basis</th><td>Fundamentele kennis van financiële dienstverlening, wet- en regelgeving en ethiek. Verplicht voor iedereen die over financiële producten adviseert, naast het vakdiploma.</td><td><span class="tag tag-req">Verplicht</span></td></tr>
-            <tr><th scope="row">Wft Hypothecair Krediet</th><td>Adviseren over hypotheken: hypotheekvormen, de financiële situatie van de klant, hypotheekproducten en wetgeving rond hypothecair krediet.</td><td><span class="tag tag-req">Verplicht</span></td></tr>
-            <tr><th scope="row">Wft Vermogen</th><td>Verplicht als je ook adviseert over vermogensopbouw, zoals sparen en beleggen.</td><td><span class="tag tag-opt">Bij aanvullend advies</span></td></tr>
-            <tr><th scope="row">Wft Consumptief Krediet</th><td>Verplicht als je ook adviseert over consumptieve kredieten, zoals persoonlijke leningen en doorlopend krediet.</td><td><span class="tag tag-opt">Bij aanvullend advies</span></td></tr>
-            <tr><th scope="row">Wft Inkomen</th><td>Verplicht als je adviseert over inkomensverzekeringen, zoals een arbeidsongeschiktheidsverzekering.</td><td><span class="tag tag-opt">Bij aanvullend advies</span></td></tr>
+          <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Diploma</th><th scope="col" role="columnheader">Wanneer nodig</th><th scope="col" role="columnheader">Voor hypotheekadvies</th></tr></thead>
+          <tbody role="rowgroup">
+            <tr role="row"><th scope="row" role="rowheader">Wft Basis</th><td role="cell">Fundamentele kennis van financiële dienstverlening, wet- en regelgeving en ethiek. Verplicht voor iedereen die over financiële producten adviseert, naast het vakdiploma.</td><td role="cell"><span class="tag tag-req">Verplicht</span></td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Wft Hypothecair Krediet</th><td role="cell">Adviseren over hypotheken: hypotheekvormen, de financiële situatie van de klant, hypotheekproducten en wetgeving rond hypothecair krediet.</td><td role="cell"><span class="tag tag-req">Verplicht</span></td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Wft Vermogen</th><td role="cell">Verplicht als je ook adviseert over vermogensopbouw, zoals sparen en beleggen.</td><td role="cell"><span class="tag tag-opt">Bij aanvullend advies</span></td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Wft Consumptief Krediet</th><td role="cell">Verplicht als je ook adviseert over consumptieve kredieten, zoals persoonlijke leningen en doorlopend krediet.</td><td role="cell"><span class="tag tag-opt">Bij aanvullend advies</span></td></tr>
+            <tr role="row"><th scope="row" role="rowheader">Wft Inkomen</th><td role="cell">Verplicht als je adviseert over inkomensverzekeringen, zoals een arbeidsongeschiktheidsverzekering.</td><td role="cell"><span class="tag tag-opt">Bij aanvullend advies</span></td></tr>
           </tbody>
         </table>
       </div>
@@ -255,6 +255,7 @@
 (function(){var b=document.querySelector('.nav-toggle'),n=document.getElementById('hoofdmenu');if(!b||!n)return;
 function set(o){n.classList.toggle('is-open',o);b.setAttribute('aria-expanded',o?'true':'false');}
 b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+document.addEventListener('click',function(e){if(b.getAttribute('aria-expanded')==='true'&&!n.contains(e.target)&&!b.contains(e.target))set(false);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus();}});})();
 </script>
 </body>
