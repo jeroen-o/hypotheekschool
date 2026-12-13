@@ -256,3 +256,37 @@ tbody th { font-weight: 650; color: var(--navy); white-space: nowrap; }
   .hero, .page-hero { background: none; color: #000; }
   .hero h1, .page-hero h1 { color: #000; }
 }
+
+/* ---------- Mobiele verfijningen ---------- */
+.breadcrumb a { display: inline-block; padding: 4px 0; }
+.site-footer li a { display: inline-block; padding: 4px 0; }
+.site-footer li { margin-bottom: 4px; }
+
+@media (max-width: 960px) {
+  .article { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  /* Knoppen in de hero over volle breedte */
+  .hero .btn-row { flex-direction: column; }
+  .hero .btn-row .btn { width: 100%; }
+  .hero .lead { font-size: 1.08rem; }
+
+  /* Praktijkdagdelen als compacte lijst */
+  .topics { gap: 0; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .topics li { border: 0; border-radius: 0; padding: 14px 18px; }
+  .topics li + li { border-top: 1px solid var(--line); }
+
+  /* Tabel Wft-diploma's als gestapelde kaarten */
+  .table-wrap { border: 0; overflow: visible; }
+  .table-wrap table, .table-wrap tbody, .table-wrap tr, .table-wrap th, .table-wrap td { display: block; width: 100%; }
+  .table-wrap caption { display: block; padding: 0 0 12px; }
+  .table-wrap thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .table-wrap tr { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; background: var(--white); }
+  .table-wrap th, .table-wrap td { padding: 0; border: 0; }
+  .table-wrap tbody th { white-space: normal; font-size: 1.05rem; margin-bottom: 6px; }
+  .table-wrap td { color: var(--muted); }
+  .table-wrap td:last-child { margin-top: 10px; }
+
+  .cta-band .btn { width: 100%; }
+  .steps > li { padding: 76px 20px 22px; }
+}
