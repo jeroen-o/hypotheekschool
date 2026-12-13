@@ -18,3 +18,7 @@ Kernfeiten:
 - [Partners](https://hypotheekschool.nl/partners/): partner worden en de partijen achter het praktijkprogramma
 - [Over ons](https://hypotheekschool.nl/over-ons/): over het opleidingsinstituut
 - [Contact](https://hypotheekschool.nl/contact/)
+
+## Optional
+
+- [Volledige inhoud](https://hypotheekschool.nl/llms-full.txt): alle teksten van de site in één Markdown-bestand
